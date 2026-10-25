@@ -4,11 +4,17 @@
     "BASE": {
       "version": "12.9.2-cudnn-devel-ubuntu24.04"
     },
+    "SAGE": {
+      "version": "2.2.0",
+      "gitref": "refs/tags/v2.2.0",
+      "revision": "eb615cf6cf4d221338033340ee2de1c37fbdba4a",
+      "url": "https://github.com/thu-ml/SageAttention/releases/tag/v2.2.0"
+    },
     "UV": {
-      "version": "0.13.1",
-      "gitref": "refs/tags/0.13.1",
-      "revision": "62faed3351cfee2121b3c28b937b1f4b93233a93",
-      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.1"
+      "version": "0.13.5",
+      "gitref": "refs/tags/0.13.5",
+      "revision": "46776a95d6686ac0160c10611327ce491e6b202f",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.5"
     }
   }
 }
