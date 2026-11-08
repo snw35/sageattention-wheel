@@ -2,7 +2,7 @@
   "version": 2,
   "data": {
     "BASE": {
-      "version": "13.4.3-cudnn-devel-ubuntu26.04"
+      "version": "13.5.0-cudnn-devel-ubuntu26.04"
     },
     "SAGE": {
       "version": "2.2.0",
@@ -11,10 +11,10 @@
       "url": "https://github.com/thu-ml/SageAttention/releases/tag/v2.2.0"
     },
     "UV": {
-      "version": "0.13.6",
-      "gitref": "refs/tags/0.13.6",
-      "revision": "329bf9448afd9f9088d14a4d57fbc61eb454f117",
-      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.6"
+      "version": "0.13.7",
+      "gitref": "refs/tags/0.13.7",
+      "revision": "316c827e058c16b71d5c507a20729c2995a7bcce",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.7"
     }
   }
 }
