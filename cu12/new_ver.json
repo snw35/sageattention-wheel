@@ -11,10 +11,10 @@
       "url": "https://github.com/thu-ml/SageAttention/releases/tag/v2.2.0"
     },
     "UV": {
-      "version": "0.13.7",
-      "gitref": "refs/tags/0.13.7",
-      "revision": "316c827e058c16b71d5c507a20729c2995a7bcce",
-      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.7"
+      "version": "0.13.8",
+      "gitref": "refs/tags/0.13.8",
+      "revision": "3d97a6aad5ad989c1b4fc89406d54f0dce370b72",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.8"
     }
   }
 }
