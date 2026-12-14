@@ -1,4 +1,4 @@
-FROM nvidia/cuda:13.5.0-cudnn-devel-ubuntu26.04
+FROM nvidia/cuda:13.5.1-cudnn-devel-ubuntu26.04
 
 # The nvcc compiler and full CUDA libs are needed to compile sageattention
 
@@ -27,10 +27,10 @@ ENV UV_PYTHON_VERSIONS=
 ENV TORCH_INDEX_URL=https://download.pytorch.org/whl/cu130
 
 # Version variables controlled by https://github.com/snw35/dfupdate
-ENV UV_VERSION=0.13.13
+ENV UV_VERSION=0.13.15
 ENV UV_URL=https://github.com/astral-sh/uv/releases/download/${UV_VERSION}
 ENV UV_FILENAME=uv-x86_64-unknown-linux-gnu.tar.gz
-ENV UV_SHA256=f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9
+ENV UV_SHA256=0bfe1e1319fcf977189b2cae1e39de6525f9412714a580b5c6d209d03e7dceab
 
 # Install UV
 RUN curl -L -O ${UV_URL}/${UV_FILENAME} \
